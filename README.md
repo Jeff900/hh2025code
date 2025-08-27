@@ -56,4 +56,4 @@ elif current_mode == 2:
         time.sleep(mode_delay)
 ```
 
-And also add your new bananamode to the `banana_modes` variable. See topic above for more information
+And also add your new bananamode to the `banana_modes` variable. See topic above for more information.
